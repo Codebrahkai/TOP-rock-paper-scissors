@@ -73,7 +73,6 @@ function playRound (humanChoice, computerChoice) {
     humanScore = 0 
     computerScore = 0
     }
-
     }
 
 const rock = document.querySelector(".rock")
